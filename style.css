@@ -1,0 +1,39 @@
+
+:root{color-scheme:light;--paper:#fffbf3;--ink:#3c4034;--olive:#65734f;--line:#e4dac5}
+*{box-sizing:border-box}body{margin:0;background:#eee8dc;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}main{max-width:900px;margin:24px auto;background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 7px 36px #524b3622}header img{width:100%;height:auto;display:block}h1{font-size:clamp(1.75rem,5vw,3rem);font-weight:normal;line-height:1.17;text-align:center;margin:28px 20px 16px;color:#526041}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 16px 24px;border-bottom:1px solid var(--line)}nav a{font:500 .94rem system-ui,sans-serif;text-decoration:none;color:var(--olive);border:1px solid #cecbb7;border-radius:22px;padding:8px 14px;background:#fffcf7}nav a[aria-current="true"]{background:#65734f;color:white;border-color:#65734f}nav a:focus-visible{outline:3px solid #b88d42;outline-offset:2px}article{max-width:690px;margin:auto;padding:24px 30px 44px}.translation{padding:5px 0 20px;scroll-margin-top:20px}.translation+.translation{border-top:1px solid var(--line);padding-top:28px}h2{font:500 .92rem system-ui,sans-serif;color:var(--olive);letter-spacing:.035em;margin:0 0 20px}p{font-size:clamp(1.05rem,2.2vw,1.19rem);margin:0 0 1.1em}.signoff{margin-top:1.5em;color:#526041}.signoff strong{font-size:1.35em;font-weight:normal}[hidden]{display:none!important}@media(max-width:600px){main{margin:0;border-radius:0}article{padding:22px 22px 36px}h1{margin-top:22px}nav{gap:6px}nav a{padding:8px 10px}}@media print{body{background:white}main{margin:0;box-shadow:none;max-width:100%;border-radius:0}header img{max-height:230px;object-fit:contain}nav{display:none}article{padding:10px 20px;max-width:none}.translation[hidden]{display:block!important}.translation+.translation{break-before:page}h2{color:#333}p{font-size:12pt}}
+
+.family-slot img{display:block;width:100%;height:auto;border-radius:12px;margin:26px 0}.payment,.counter{border-top:1px solid var(--line);margin-top:30px;padding-top:24px}.payment h3{font-size:1.3rem;color:var(--olive);font-weight:normal;margin:0 0 12px}.methods{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}.methods div{border:1px solid var(--line);border-radius:9px;padding:12px;background:#fffdf8;font:500 .95rem system-ui,sans-serif}.payment .pending{font-size:.9rem;color:var(--olive);margin-top:12px}.counter{text-align:center}.counter strong{font-size:2.5rem;font-weight:normal;color:var(--olive)}.counter p{margin:8px 0}.counter p:last-child{font-size:1rem}
+.counter .rates{font: .95rem system-ui,sans-serif;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin:10px 0}.counter .details{font:.83rem system-ui,sans-serif;color:var(--olive);line-height:1.5}.methods:empty{display:none}.counter .rates span{white-space:nowrap}
+
+/* Payment menu: visible only for reviewed configured methods. */
+.payment .methods { display:block; }
+.payment .methods:empty{display:none}
+.pay-region{border:1px solid var(--line);border-radius:10px;margin:9px 0;padding:10px 14px;background:#fffdf8}
+.pay-region > summary{cursor:pointer;color:var(--olive);font:600 1rem system-ui,sans-serif;padding:4px 0}
+.pay-method{border-top:1px solid var(--line);margin:8px 0;padding:8px 0}
+.pay-method > summary{cursor:pointer;font:500 .97rem system-ui,sans-serif;color:var(--ink)}
+.payment .methods div.pay-body,.payment .methods div.pay-copy,.payment .methods .pay-body div{border:0;background:transparent;padding:4px 0;font:inherit}
+.pay-body h4{margin:12px 0 5px;font-size:1rem;color:var(--olive)}
+.pay-note{font: .88rem/1.5 system-ui,sans-serif;color:var(--olive);margin:8px 0}
+.pay-action{display:inline-block;padding:10px 14px;margin:4px 5px 4px 0;border:1px solid var(--olive);border-radius:9px;background:var(--olive);color:white;font:500 .9rem system-ui,sans-serif;text-decoration:none;cursor:pointer;max-width:100%;white-space:normal}
+.pay-action:focus-visible,summary:focus-visible{outline:3px solid #b88d42;outline-offset:3px}
+.pay-copy code{display:block;overflow-wrap:anywhere;user-select:all;padding:8px;background:#f3efe4;border-radius:6px;font-size:.9rem}
+.pay-qr{display:block;max-width:min(100%,220px);height:auto;margin:10px auto}
+.pay-body label{display:block;font:.9rem system-ui,sans-serif;margin:12px 0}
+.pay-body label input,.pay-body label select,.pay-body label textarea{display:block;width:100%;margin:5px 0;padding:10px;border:1px solid var(--line);border-radius:6px;background:white;font:inherit}
+.payment-selection[hidden]{display:none!important}.payment .payment-selection{border:0;background:transparent;padding:0;margin-top:12px;}.methods > button.pay-action{display:block;margin:12px auto;text-align:center;min-height:46px;font-size:1rem;}
+
+/* Optional sharing, separate from payments. */
+.share-panel{margin:24px auto 0;text-align:center;color:var(--olive);max-width:420px}
+.share-panel>summary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:9px 20px;border:1px solid #aab297;border-radius:24px;background:#fffcf7;color:var(--olive);font:500 .95rem system-ui,sans-serif;cursor:pointer;list-style:none}
+.share-panel>summary::-webkit-details-marker{display:none}
+.share-panel>summary::before{content:'↗';font-size:1.2em;line-height:1}
+.share-panel[open]>summary{background:#e9ecdf}
+.share-options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px auto 0}
+.share-options button{min-height:44px;padding:10px 8px;background:#fffdf8;border:1px solid var(--line);border-radius:9px;color:var(--olive);font:500 .9rem/1.25 system-ui,sans-serif;cursor:pointer}
+.share-options button:hover{background:#e9ecdf}
+.share-options button:focus-visible,.share-link:focus-visible{outline:3px solid #b88d42;outline-offset:2px}
+.share-status{font:.86rem/1.5 system-ui,sans-serif;margin:10px 0 0;min-height:0}
+.share-status:empty{display:none}
+.share-link{display:block;width:100%;font:.85rem system-ui,sans-serif;padding:8px;border:1px solid var(--line);border-radius:6px;margin:8px 0}
+@media print{.share-panel{display:none!important}}

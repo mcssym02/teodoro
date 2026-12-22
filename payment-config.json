@@ -1,0 +1,17 @@
+{
+  "formUrl": "https://script.google.com/macros/s/AKfycby47WFPIJK76HuEEfBmIMKICGppotS0mbfBfm0EIUphsW8V_hBtFGK8X9wg4cIiEPRG/exec",
+  "enabled": [
+    "sepa",
+    "wero",
+    "card-eur",
+    "ach",
+    "card-usd",
+    "interac",
+    "pix",
+    "cocos",
+    "wisetag",
+    "usdc",
+    "eurc"
+  ],
+  "papayouxReady": true
+}

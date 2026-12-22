@@ -1,0 +1,4 @@
+# Les moteurs doivent pouvoir lire le meta noindex.
+# Pour un site de projet, seul le robots.txt à la racine du domaine est reconnu.
+User-agent: *
+Disallow:
