@@ -1,10 +1,10 @@
 'use strict';
 (() => {
   const languages = {
-    fr: {title:"Olá, mundo! Eu sou o Teodoro!",text:"Découvrez le faire-part de Teodoro ❤️",copied:"Lien copié !",unavailable:"Le partage sera disponible après la publication du faire-part.",manual:"Copiez ce lien :"},
-    pt: {title:"Olá, mundo! Eu sou o Teodoro!",text:"Conheça o anúncio de nascimento do Teodoro ❤️",copied:"Link copiado!",unavailable:"O compartilhamento estará disponível após a publicação do anúncio.",manual:"Copie este link:"},
-    es: {title:"Olá, mundo! Eu sou o Teodoro!",text:"Descubre el anuncio de nacimiento de Teodoro ❤️",copied:"¡Enlace copiado!",unavailable:"Podrás compartir el anuncio una vez publicado.",manual:"Copia este enlace:"},
-    en: {title:"Olá, mundo! Eu sou o Teodoro!",text:"Discover Teodoro’s birth announcement ❤️",copied:"Link copied!",unavailable:"Sharing will be available after the announcement is published.",manual:"Copy this link:"}
+    fr: {title:"Olá, mundo! Sou o Teodoro e estou chegando! ❤️",text:"Teodoro arrive bientôt ! Découvrez notre faire-part ❤️",copied:"Lien copié !",unavailable:"Le partage sera disponible après la publication du faire-part.",manual:"Copiez ce lien :"},
+    pt: {title:"Olá, mundo! Sou o Teodoro e estou chegando! ❤️",text:"O Teodoro está chegando! Conheça nosso anúncio ❤️",copied:"Link copiado!",unavailable:"O compartilhamento estará disponível após a publicação do anúncio.",manual:"Copie este link:"},
+    es: {title:"Olá, mundo! Sou o Teodoro e estou chegando! ❤️",text:"¡Teodoro llegará pronto! Descubre nuestro anuncio ❤️",copied:"¡Enlace copiado!",unavailable:"Podrás compartir el anuncio una vez publicado.",manual:"Copia este enlace:"},
+    en: {title:"Olá, mundo! Sou o Teodoro e estou chegando! ❤️",text:"Teodoro is coming soon! Discover our announcement ❤️",copied:"Link copied!",unavailable:"Sharing will be available after the announcement is published.",manual:"Copy this link:"}
   };
   const root=document.documentElement;
   const preview=root.dataset.privatePreview==='true';
